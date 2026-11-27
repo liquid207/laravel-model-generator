@@ -84,6 +84,28 @@ will lose all changes when they are generated again.
 to have two classes for the same thing. However, it is up to you
 to decide whether this approach gives value to your project :-)
 
+## Testing
+
+```shell
+composer test
+```
+
+### Baseline model generation tests
+
+The baseline suite runs the generator against a real MySQL database (via Docker) using
+[Orchestra Testbench](https://github.com/orchestral/testbench), migrating a broad set of
+schema edge cases and comparing every generated model against the snapshots in
+`tests/Baseline/Snapshots`.
+
+```shell
+composer db:up
+composer test:baseline
+
+# Re-generate the snapshots after an intentional change in output
+composer test:baseline:update
+composer db:down
+```
+
 #### Support
 
 For the time being, this package supports MySQL, PostgreSQL and SQLite databases. Support for other databases are encouraged to be added through pull requests.

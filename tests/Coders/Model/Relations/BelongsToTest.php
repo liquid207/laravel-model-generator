@@ -7,7 +7,7 @@ use Reliese\Coders\Model\Relations\BelongsTo;
 
 class BelongsToTest extends TestCase
 {
-    public function provideForeignKeyStrategyPermutations()
+    public static function provideForeignKeyStrategyPermutations()
     {
         // usesSnakeAttributes, primaryKey, foreignKey, expected
         return [
@@ -55,7 +55,7 @@ class BelongsToTest extends TestCase
         );
     }
 
-    public function provideRelatedStrategyPermutations()
+    public static function provideRelatedStrategyPermutations()
     {
         // usesSnakeAttributes, relatedClassName, expected
         return [

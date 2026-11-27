@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/11.5/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         cacheDirectory=".phpunit.cache/baseline"
+         colors="true">
+  <testsuites>
+    <testsuite name="Reliese Baseline Test Suite">
+      <directory suffix="Test.php">./tests/Baseline</directory>
+    </testsuite>
+  </testsuites>
+  <php>
+    <env name="APP_ENV" value="testing"/>
+    <env name="BASELINE_DB_HOST" value="127.0.0.1"/>
+    <env name="BASELINE_DB_PORT" value="33061"/>
+    <env name="BASELINE_DB_DATABASE" value="reliese_baseline"/>
+    <env name="BASELINE_DB_USERNAME" value="reliese"/>
+    <env name="BASELINE_DB_PASSWORD" value="secret"/>
+  </php>
+</phpunit>

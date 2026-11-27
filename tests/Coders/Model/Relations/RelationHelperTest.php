@@ -5,7 +5,7 @@ use Reliese\Coders\Model\Relations\RelationHelper;
 
 class RelationHelperTest extends TestCase
 {
-    public function provideKeys()
+    public static function provideKeys()
     {
         // usesSnakeAttributes, primaryKey, foreignKey, expected
         return [

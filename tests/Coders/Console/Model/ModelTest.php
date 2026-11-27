@@ -8,7 +8,7 @@ use Reliese\Meta\Blueprint;
 
 class ModelTest extends TestCase
 {
-    public function dataForTestPhpTypeHint()
+    public static function dataForTestPhpTypeHint()
     {
         return [
             'Non-nullable int' => [
@@ -31,13 +31,13 @@ class ModelTest extends TestCase
                 'nullable' => true,
                 'expect' => 'array|null',
             ],
-            'Non-nullable date' => [
-                'castType' => 'date',
+            'Non-nullable datetime' => [
+                'castType' => 'datetime',
                 'nullable' => false,
                 'expect' => '\Carbon\Carbon',
             ],
-            'Nullable date' => [
-                'castType' => 'date',
+            'Nullable datetime' => [
+                'castType' => 'datetime',
                 'nullable' => true,
                 'expect' => '\Carbon\Carbon|null',
             ],
@@ -113,7 +113,7 @@ class ModelTest extends TestCase
         $this->assertSame($expectedTypehint, $relation->hint());
     }
 
-    public function provideDataForTestNullableRelationships()
+    public static function provideDataForTestNullableRelationships()
     {
         return [
             'Nullable Relation' => [

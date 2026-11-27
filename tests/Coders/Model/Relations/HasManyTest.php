@@ -8,7 +8,7 @@ use Reliese\Coders\Model\Relations\HasMany;
 
 class HasManyTest extends TestCase
 {
-    public function provideForeignKeyStrategyPermutations()
+    public static function provideForeignKeyStrategyPermutations()
     {
         // usesSnakeAttributes, subjectName, relationName, primaryKey, foreignKey, expected
         return [
@@ -68,7 +68,7 @@ class HasManyTest extends TestCase
         );
     }
 
-    public function provideRelatedStrategyPermutations()
+    public static function provideRelatedStrategyPermutations()
     {
         // usesSnakeAttributes, subjectName, relatedName, expected
         return [

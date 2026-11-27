@@ -26,7 +26,7 @@ class ConfigTest extends TestCase
         $this->assertEquals($expected, $config->get($baseBlueprint, $key));
     }
 
-    public function provideDataForTestGet()
+    public static function provideDataForTestGet()
     {
         return [
             'Basic Key' => [
